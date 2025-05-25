@@ -1,5 +1,8 @@
 # 🎮 MOLE'S WORLD - GAME OVERVIEW
 
+> __To Childhood, to Nostalgia__  
+> Inspired by [摩尔庄园](http://mole.61.com)
+
 A multi-scene command-line RPG where players explore, interact, and progress through a whimsical world.
 
 ## Prerequisites
